@@ -4,12 +4,14 @@ import WLink from '@/Widgets/WLink.vue'
 import CompLandSection from '@/Components/Landing/Common/CompLandSection.vue';
 import CompLandCard from './Common/CompLandCard.vue';
 
+// Homepage top 5, ordered by signal strength: local/agentic AI first,
+// then rare compiler/transpiler work, then shipped developer tooling.
 const featuredProjectIds = [
-  'personal-workbook-lm',
-  'social-app',
-  'kutlync',
-  'task-manager',
-  'progressive-py',
+  'personal-workbook-lm', // PAWM — local BYOK language-model workbook
+  'offline-assistant', // QOD — offline Qwen desktop assistant
+  'pjx', // Pythonic API that generates JavaScript
+  'manimscript', // Declarative language transpiling to Manim Python
+  'progressive-py', // ProgressivePy — Python progress-bar library
 ]
 
 const featuredProjects = featuredProjectIds
@@ -25,6 +27,7 @@ const featuredProjects = featuredProjectIds
           <div class="w-full h-full">
             <div class="w-full flex flex-row text-xl font-bold justify-center items-center">
               <img v-if="project.icon" width="160" height="160" :src="project.icon" loading="lazy" decoding="async" :alt="`${project.title} logo`" class="object-contain aspect-square max-w-40 rounded-4xl" />
+              <img v-else-if="project.screenshots?.[0]" width="320" height="200" :src="project.screenshots[0].src" loading="lazy" decoding="async" :alt="project.screenshots[0].alt" class="object-cover aspect-[8/5] w-full max-w-56 rounded-2xl" />
             </div>
           </div>
           <div class="w-full h-full flex flex-col justify-between items-center p-2">

@@ -5,9 +5,9 @@ import CompLandSectionHeading from './Common/CompLandSectionHeading.vue';
 
 const abouts = [
 	{
-		desc: '29 June (2010)',
-		title: 'Birthday',
-		icon: '🎈'
+		desc: 'Agentic Local AI',
+		title: 'Focus',
+		icon: '🤖'
 	},
 	{
 		desc: 'ICS-II (Pursuing)',
@@ -20,9 +20,9 @@ const abouts = [
 		icon: '💻'
 	},
 	{
-		title: 'Hobby',
-		desc: 'Learning',
-		icon: '📙'
+		title: 'Shipped',
+		desc: '30+ Repos',
+		icon: '🚀'
 	}
 ]
 

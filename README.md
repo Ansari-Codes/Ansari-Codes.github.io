@@ -17,16 +17,18 @@ archive has its own write-up covering what it is, how it was built, how to use
 it, its stack, and its milestones, with links to source code and live demos
 where available.
 
-Featured work in the archive includes:
+The homepage features the five strongest-signal projects, in order:
 
-- **ManimScript** — a declarative scripting language that transpiles `.manim`
-  files into Python for Manim animations
-- **FinCalc** — a collection of interactive financial calculators
-- **HSK Plus** — an interactive Mandarin Chinese learning platform
-- **DotMuted** — an experimental full-stack social platform
-- **PAWM** — a local-first, bring-your-own-key language-model workbook
-- **PySb3**, **Ablop Lang**, **Funlang**, **ProgressivePy** — language and
-  Python experiments
+1. **PAWM** — a local-first, bring-your-own-key language-model workbook
+2. **QOD** — an offline desktop assistant running Qwen models locally
+3. **PJX** — a Pythonic API that generates JavaScript code from Python
+4. **ManimScript** — a declarative scripting language that transpiles `.manim`
+   files into Python for Manim animations
+5. **ProgressivePy** — progress bars and spinners for Python terminal and
+   Jupyter environments
+
+The full archive also includes FinCalc, HSK Plus, DotMuted, PySb3, Ablop Lang,
+Funlang, and more.
 
 ## Features
 
