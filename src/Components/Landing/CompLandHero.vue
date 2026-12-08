@@ -19,8 +19,9 @@ defineEmits<{ 'scroll-to': [id: string] }>()
           class="mb-7 max-w-180 text-[clamp(3rem,5vw,5rem)] font-bold leading-[0.88] tracking-[-0.06em] text-ink">
           Muhammad <br><span class="text-[clamp(4rem,8vw,8rem)] text-accent-strong">Abu Bakar</span><br> Siddique Ansari
         </h1>
-        <p class="max-w-110 text-[1.1rem] leading-[1.7] text-muted">I turn “what if?” into things you can click, use,
-          and enjoy. Web apps, Python experiments, and a big appetite for learning. <span aria-hidden="true">🚀</span>
+        <p class="max-w-110 text-[1.1rem] leading-[1.7] text-muted">I turn “what if?” into shipped systems: local
+          agentic AI tools, compilers and transpilers, and web apps you can click, use, and enjoy. <span
+            aria-hidden="true">🚀</span>
         </p>
         <div class="my-8 mb-16 flex items-center gap-6 max-sm:mb-12">
           <WButton size="lg" @click="$emit('scroll-to', 'projects')">See my work <span>↘</span></WButton>
