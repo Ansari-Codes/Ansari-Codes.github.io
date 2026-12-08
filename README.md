@@ -1,42 +1,157 @@
-# portfolio
+# Ansari Codes — Portfolio
 
-This template should help get you started developing with Vue 3 in Vite.
+Personal portfolio of **Muhammad Abu Bakar Siddique Ansari** — a curious web and
+software developer building with Python, TypeScript, Vue, and creative ideas.
 
-## Recommended IDE Setup
+**Live site:** [ansari-codes.github.io](https://ansari-codes.github.io)
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+![Ansari Codes portfolio homepage](src/assets/projects/portfolio-screenshot.png)
 
-## Recommended Browser Setup
+## About
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+This repository contains the source for the Ansari Codes portfolio: a fast,
+static single-page application that presents Abu Bakar's background, skills,
+services, and a curated archive of **18 projects** — web apps, Python tools,
+programming-language experiments, and local-AI utilities. Each project in the
+archive has its own write-up covering what it is, how it was built, how to use
+it, its stack, and its milestones, with links to source code and live demos
+where available.
 
-## Type Support for `.vue` Imports in TS
+Featured work in the archive includes:
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+- **ManimScript** — a declarative scripting language that transpiles `.manim`
+  files into Python for Manim animations
+- **FinCalc** — a collection of interactive financial calculators
+- **HSK Plus** — an interactive Mandarin Chinese learning platform
+- **DotMuted** — an experimental full-stack social platform
+- **PAWM** — a local-first, bring-your-own-key language-model workbook
+- **PySb3**, **Ablop Lang**, **Funlang**, **ProgressivePy** — language and
+  Python experiments
 
-## Customize configuration
+## Features
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+- **Landing page** with hero, about, experience, toolkit, skills, featured
+  projects, interests, services, and contact sections
+- **Project archive** at `/projects` with filtering by group (web, Python,
+  local, language, other) and a detailed view for every project
+- **Dark mode** that follows the visitor's system preference on first visit
+  and remembers their choice afterwards
+- **Scroll-reveal animations** that respect `prefers-reduced-motion`
+- **Accessible by default** — skip-to-content link, visible focus states,
+  semantic landmarks, and reduced-motion support
+- **Lazy-loaded sections** so the landing page paints fast
+- **Fully responsive** from mobile to large desktop screens
+- **Zero-backend deployment** — a static build served by GitHub Pages
 
-## Project Setup
+## Tech Stack
+
+| Layer | Technology |
+| --- | --- |
+| Framework | [Vue 3](https://vuejs.org/) (Composition API, `<script setup>`) |
+| Language | [TypeScript](https://www.typescriptlang.org/) |
+| Routing | [Vue Router](https://router.vuejs.org/) (HTML5 history mode) |
+| Styling | [Tailwind CSS 4](https://tailwindcss.com/) via the Vite plugin |
+| Build tool | [Vite](https://vite.dev/) |
+| Type checking | `vue-tsc` |
+| Hosting / CI | GitHub Pages + GitHub Actions |
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js `^22.18.0` or `>=24.12.0` (see `engines` in `package.json`)
+- npm
+
+### Install and run
 
 ```sh
+git clone https://github.com/Ansari-Codes/Ansari-Codes.github.io.git
+cd Ansari-Codes.github.io
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
 ```
 
-### Type-Check, Compile and Minify for Production
+The dev server prints a local URL (by default `http://localhost:5173`).
 
-```sh
-npm run build
+### Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite dev server with hot reload |
+| `npm run build` | Type-check (`vue-tsc`) and build for production into `dist/` |
+| `npm run build-only` | Production build without the type-check step |
+| `npm run preview` | Preview the production build locally |
+| `npm run type-check` | Run TypeScript type checking only |
+
+## Project Structure
+
+```text
+.
+├── .github/workflows/main.yml   # GitHub Pages deployment workflow
+├── index.html                   # HTML shell, meta tags, theme bootstrap
+├── src/
+│   ├── App.vue                  # Root component (router outlet)
+│   ├── main.ts                  # App entry point
+│   ├── constants.ts             # Name, email, and social links
+│   ├── reveal.ts                # Scroll-reveal directive
+│   ├── styles.css               # Tailwind theme and global styles
+│   ├── router/index.ts          # Routes: / and /projects
+│   ├── Data/projects.data.ts    # Typed project archive (18 projects)
+│   ├── Pages/                   # PageLanding.vue, PageProjects.vue
+│   ├── Components/              # Header, footer, landing & project sections
+│   ├── Widgets/                 # Small reusable UI primitives
+│   └── assets/                  # Images, icons, project screenshots
+├── package.json
+└── vite.config.ts               # Vue + Tailwind plugins, @ alias for src/
 ```
+
+## Editing Content
+
+Most content changes need no component work:
+
+- **Identity and social links** — edit `src/constants.ts` (name, email,
+  GitHub, LinkedIn, and other profiles).
+- **Projects** — add or edit entries in the `projects` array in
+  `src/Data/projects.data.ts`. Each entry is typed (`Project` interface) and
+  supports a description, group, technologies, repository/live links, icon,
+  banner, screenshots, blog-style write-up sections, and milestones. Drop any
+  new screenshots into `src/assets/projects/` and reference them the same way
+  as the existing entries.
+- **Landing sections** — each section is its own component under
+  `src/Components/Landing/` (hero, about, experience, tools, skills,
+  projects, interests, services, contact).
+- **Theme and global styles** — `src/styles.css`, including the dark-mode
+  palette.
+
+## Deployment
+
+Pushing to the `main` branch automatically deploys the site through GitHub
+Actions (`.github/workflows/main.yml`):
+
+1. Check out the repository and set up Node.js 22 with npm caching.
+2. Install dependencies with `npm ci`.
+3. Build with `npm run build` (type-check included).
+4. Copy `dist/index.html` to `dist/404.html` so direct visits to SPA routes
+   like `/projects` resolve correctly on GitHub Pages.
+5. Publish `dist/` to GitHub Pages.
+
+The workflow can also be run manually from the repository's **Actions** tab
+(`workflow_dispatch`).
+
+## Contact
+
+- **Email:** [ansaricodes@gmail.com](mailto:ansaricodes@gmail.com)
+- **GitHub:** [github.com/Ansari-Codes](https://github.com/Ansari-Codes)
+- **LinkedIn:** [linkedin.com/in/ansari-codes](https://www.linkedin.com/in/ansari-codes)
+- **YouTube:** [youtube.com/@ansaricode](https://www.youtube.com/@ansaricode)
+- **Medium:** [medium.com/@ansaricodes](https://medium.com/@ansaricodes)
+
+Open to opportunities — if you have a project, collaboration, or role in mind,
+the contact section on the [live site](https://ansari-codes.github.io) is the
+fastest way to reach out.
+
+## License
+
+No license file is included in this repository. The code, writing, and assets
+remain the property of Muhammad Abu Bakar Siddique Ansari; please get in touch
+before reusing them.
