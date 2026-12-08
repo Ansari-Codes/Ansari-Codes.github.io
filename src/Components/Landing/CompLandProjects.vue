@@ -4,14 +4,12 @@ import WLink from '@/Widgets/WLink.vue'
 import CompLandSection from '@/Components/Landing/Common/CompLandSection.vue';
 import CompLandCard from './Common/CompLandCard.vue';
 
-// Homepage top 5, ordered by signal strength: local/agentic AI first,
-// then rare compiler/transpiler work, then shipped developer tooling.
 const featuredProjectIds = [
-  'personal-workbook-lm', // PAWM — local BYOK language-model workbook
-  'offline-assistant', // QOD — offline Qwen desktop assistant
-  'pjx', // Pythonic API that generates JavaScript
-  'manimscript', // Declarative language transpiling to Manim Python
-  'progressive-py', // ProgressivePy — Python progress-bar library
+  'personal-workbook-lm',
+  'social-app',
+  'kutlync',
+  'task-manager',
+  'progressive-py',
 ]
 
 const featuredProjects = featuredProjectIds
