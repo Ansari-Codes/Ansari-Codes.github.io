@@ -11,6 +11,7 @@ const CompLandSkills = defineAsyncComponent(() => import('@/Components/Landing/C
 const CompLandTools = defineAsyncComponent(() => import('@/Components/Landing/CompLandTools.vue'))
 const CompLandServices = defineAsyncComponent(() => import('@/Components/Landing/CompLandServices.vue'))
 const CompLandExperience = defineAsyncComponent(() => import('@/Components/Landing/CompLandExperience.vue'))
+const CompLandCertificates = defineAsyncComponent(() => import('@/Components/Landing/CompLandCertificates.vue'))
 
 let hashFrame = 0
 const initialHash = location.hash.slice(1)
@@ -35,6 +36,7 @@ function scrollToSection(id: string) {
 		<CompLandExperience @vue:mounted="restoreInitialAnchor" />
 		<CompLandTools @vue:mounted="restoreInitialAnchor" />
 		<CompLandSkills @vue:mounted="restoreInitialAnchor" />
+		<CompLandCertificates @vue:mounted="restoreInitialAnchor" />
 		<CompLandProjects @vue:mounted="restoreInitialAnchor" />
 		<CompLandInterests @vue:mounted="restoreInitialAnchor" />
 		<CompLandServices @vue:mounted="restoreInitialAnchor" />

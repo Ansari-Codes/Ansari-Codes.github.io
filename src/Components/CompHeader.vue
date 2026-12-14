@@ -36,12 +36,12 @@ const navLinks: NavLink[] = [
 		goto: '/#skills'
 	},
 	{
-		label: 'Projects',
-		goto: '/projects'
+		label: 'Certificates',
+		goto: '/certificates'
 	},
 	{
-		label: 'Interests',
-		goto: '/#interests'
+		label: 'Projects',
+		goto: '/projects'
 	},
 	{
 		label: 'Services',

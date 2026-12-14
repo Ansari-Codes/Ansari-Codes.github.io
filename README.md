@@ -30,10 +30,12 @@ Featured work in the archive includes:
 
 ## Features
 
-- **Landing page** with hero, about, experience, toolkit, skills, featured
-  projects, interests, services, and contact sections
+- **Landing page** with hero, about, experience, toolkit, skills, certificates,
+  featured projects, interests, services, and contact sections
 - **Project archive** at `/projects` with filtering by group (web, Python,
   local, language, other) and a detailed view for every project
+- **Certificates** at `/certificates` — verified credentials (Packt/Coursera
+  FastAPI, Harvard CS50x) with a skills write-up and verification link for each
 - **Dark mode** that follows the visitor's system preference on first visit
   and remembers their choice afterwards
 - **Scroll-reveal animations** that respect `prefers-reduced-motion`
@@ -95,10 +97,11 @@ The dev server prints a local URL (by default `http://localhost:5173`).
 │   ├── constants.ts             # Name, email, and social links
 │   ├── reveal.ts                # Scroll-reveal directive
 │   ├── styles.css               # Tailwind theme and global styles
-│   ├── router/index.ts          # Routes: / and /projects
+│   ├── router/index.ts          # Routes: /, /projects, /certificates
 │   ├── Data/projects.data.ts    # Typed project archive (18 projects)
-│   ├── Pages/                   # PageLanding.vue, PageProjects.vue
-│   ├── Components/              # Header, footer, landing & project sections
+│   ├── Data/certificates.data.ts # Typed certificates with skills write-ups
+│   ├── Pages/                   # Landing, Projects, Certificates pages
+│   ├── Components/              # Header, footer, landing/project/cert sections
 │   ├── Widgets/                 # Small reusable UI primitives
 │   └── assets/                  # Images, icons, project screenshots
 ├── package.json
@@ -117,9 +120,14 @@ Most content changes need no component work:
   banner, screenshots, blog-style write-up sections, and milestones. Drop any
   new screenshots into `src/assets/projects/` and reference them the same way
   as the existing entries.
+- **Certificates** — add or edit entries in the `certificates` array in
+  `src/Data/certificates.data.ts`. Each entry is typed (`Certificate`
+  interface) with issuer, date, credential ID, verification URL, skills,
+  blog-style write-up sections, and milestones; it appears on the landing
+  page and at `/certificates?cert=<id>` automatically.
 - **Landing sections** — each section is its own component under
   `src/Components/Landing/` (hero, about, experience, tools, skills,
-  projects, interests, services, contact).
+  certificates, projects, interests, services, contact).
 - **Theme and global styles** — `src/styles.css`, including the dark-mode
   palette.
 
