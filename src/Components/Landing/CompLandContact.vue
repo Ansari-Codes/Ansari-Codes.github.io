@@ -2,6 +2,7 @@
 import { DEVFACE, DEVGIT, DEVINSTA, DEVLINK, DEVMAIL, DEVMEDM, DEVNUM, DEVTWIT, DEVYTUB } from '@/constants.ts';
 import CompLandCard from './Common/CompLandCard.vue';
 import CompLandSection from './Common/CompLandSection.vue';
+import { resumes } from '@/Data/resumes.data';
 
 const contacts = [
     { label: 'Email', value: DEVMAIL, href: `mailto:${DEVMAIL}`, icon: new URL('../../assets/gmail.svg', import.meta.url).href },
@@ -34,6 +35,20 @@ const contacts = [
                         <span class="max-w-full truncate text-right text-sm text-muted">{{ contact.value.split('/').at(-1) }}</span>
                     </CompLandCard>
                 </a>
+            </div>
+            <div>
+                <h2 class="text-2xl font-bold">Download my <span class="text-accent-strong">resume.</span></h2>
+                <p class="text-muted">Three role-focused, one-page resumes — pick the one that fits your opening.</p>
+            </div>
+            <div class="grid grid-cols-1 gap-3 sm:grid-cols-3">
+                <RouterLink v-for="resume in resumes" :key="resume.id"
+                    :to="{ name: 'resume', params: { id: resume.id }, query: { print: '1' } }"
+                    class="group">
+                    <CompLandCard class="h-full flex-col justify-between gap-3 p-4 transition duration-200 group-hover:-translate-y-1 group-hover:border-brand/50">
+                        <span class="font-semibold text-xl">{{ resume.role }}</span>
+                        <span class="text-sm font-semibold text-brand">Download PDF <span aria-hidden="true">↓</span></span>
+                    </CompLandCard>
+                </RouterLink>
             </div>
         </div>
     </CompLandSection>

@@ -13,9 +13,9 @@ defineProps<{
     class="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-surface text-inherit no-underline shadow-(--shadow-panel) transition duration-200 hover:-translate-y-1 hover:border-brand/50 hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
   >
     <figure class="w-full p-4 pb-0">
-      <img :src="certificate.image" :alt="certificate.imageAlt" width="1400" height="1082"
+      <img :src="certificate.image" :alt="certificate.imageAlt" width="1100" height="850"
         loading="lazy" decoding="async"
-        class="aspect-[1400/1082] w-full rounded-xl border border-line bg-white object-cover shadow-(--shadow-panel)" />
+        class="aspect-[1100/850] w-full rounded-xl border border-line bg-white object-cover shadow-(--shadow-panel)" />
     </figure>
     <div class="flex flex-1 flex-col p-5">
       <p class="text-xs font-bold uppercase tracking-[0.14em] text-brand">

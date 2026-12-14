@@ -36,6 +36,9 @@ Featured work in the archive includes:
   local, language, other) and a detailed view for every project
 - **Certificates** at `/certificates` — verified credentials (Packt/Coursera
   FastAPI, Harvard CS50x) with a skills write-up and verification link for each
+- **Resumes** at `/resumes` — three role-focused one-page resumes
+  (`/resume/python-ai`, `/resume/ai-automation`, `/resume/web-designing`) with
+  print-to-PDF download; no binary files in the repo
 - **Dark mode** that follows the visitor's system preference on first visit
   and remembers their choice afterwards
 - **Scroll-reveal animations** that respect `prefers-reduced-motion`
@@ -97,10 +100,11 @@ The dev server prints a local URL (by default `http://localhost:5173`).
 │   ├── constants.ts             # Name, email, and social links
 │   ├── reveal.ts                # Scroll-reveal directive
 │   ├── styles.css               # Tailwind theme and global styles
-│   ├── router/index.ts          # Routes: /, /projects, /certificates
+│   ├── router/index.ts          # Routes: /, /projects, /certificates, /resumes
 │   ├── Data/projects.data.ts    # Typed project archive (18 projects)
 │   ├── Data/certificates.data.ts # Typed certificates with skills write-ups
-│   ├── Pages/                   # Landing, Projects, Certificates pages
+│   ├── Data/resumes.data.ts     # Resume bodies (print-to-PDF download)
+│   ├── Pages/                   # Landing, Projects, Certificates, Resume pages
 │   ├── Components/              # Header, footer, landing/project/cert sections
 │   ├── Widgets/                 # Small reusable UI primitives
 │   └── assets/                  # Images, icons, project screenshots

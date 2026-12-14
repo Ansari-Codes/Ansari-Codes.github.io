@@ -88,9 +88,9 @@ const meta = computed(() => [
       <section id="certificate" class="scroll-mt-28 py-8">
         <h2 class="border-b border-line pb-3 text-2xl font-bold">Certificate</h2>
         <figure class="mt-5 rounded-2xl border border-line bg-surface p-4 shadow-(--shadow-panel)">
-          <img :src="certificate.image" :alt="certificate.imageAlt" width="1400" height="1082"
+          <img :src="certificate.image" :alt="certificate.imageAlt" width="1100" height="850"
             loading="lazy" decoding="async"
-            class="aspect-[1400/1082] w-full rounded-xl border border-line bg-white object-cover" />
+            class="aspect-[1100/850] w-full rounded-xl border border-line bg-white object-cover" />
           <figcaption class="flex flex-wrap items-center justify-between gap-3 px-1 pt-4 text-sm text-muted">
             <span>{{ certificate.title }} — {{ certificate.issuer }}, {{ certificate.date }}.</span>
             <a :href="certificate.verifyUrl" target="_blank" rel="noreferrer"
@@ -153,7 +153,7 @@ const meta = computed(() => [
           </p>
           <p class="mt-3 break-all font-mono text-sm text-brand">{{ certificate.verifyUrl }}</p>
           <a :href="certificate.verifyUrl" target="_blank" rel="noreferrer"
-            class="mt-4 inline-flex items-center gap-1.5 rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white no-underline transition hover:bg-brand-strong">
+            class="mt-4 inline-flex items-center gap-1.5 rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white! no-underline transition hover:bg-brand-strong">
             Verify certificate
             <span aria-hidden="true">↗</span>
           </a>

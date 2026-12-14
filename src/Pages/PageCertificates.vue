@@ -76,7 +76,7 @@ const nextCertificate = computed(() =>
         <p class="mt-3 text-muted">It may have moved, or the certificate link may be incorrect.</p>
         <RouterLink
           :to="{ name: 'certificates' }"
-          class="mt-6 inline-flex rounded-xl bg-brand px-5 py-3 font-semibold text-white no-underline transition hover:bg-brand-strong"
+          class="mt-6 inline-flex rounded-xl bg-brand px-5 py-3 font-semibold text-white! no-underline transition hover:bg-brand-strong"
         >Browse all certificates</RouterLink>
       </section>
     </div>

@@ -11,9 +11,9 @@ import CompLandCard from './Common/CompLandCard.vue'
       <CompLandCard v-for="certificate in certificates" :key="certificate.id"
         class="h-full flex-col overflow-hidden">
         <figure class="w-full p-4 pb-0">
-          <img :src="certificate.image" :alt="certificate.imageAlt" width="1400" height="1082"
+          <img :src="certificate.image" :alt="certificate.imageAlt" width="1100" height="850"
             loading="lazy" decoding="async"
-            class="aspect-[1400/1082] w-full rounded-xl border border-line bg-white object-cover shadow-(--shadow-panel)" />
+            class="aspect-[1100/850] w-full rounded-xl border border-line bg-white object-cover shadow-(--shadow-panel)" />
         </figure>
         <div class="flex w-full flex-1 flex-col p-6 pt-4">
           <p class="text-sm font-bold uppercase tracking-[0.14em] text-brand">

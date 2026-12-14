@@ -25,6 +25,7 @@ defineEmits<{ 'scroll-to': [id: string] }>()
         </p>
         <div class="my-8 mb-16 flex items-center gap-6 max-sm:mb-12">
           <WButton size="lg" @click="$emit('scroll-to', 'projects')">See my work <span>↘</span></WButton>
+          <WLink to="/resumes">Download resume <span aria-hidden="true">↓</span></WLink>
           <WLink :to="`mailto:${DEVMAIL}`" muted>Let’s talk</WLink>
         </div>
         <div class="flex gap-8.5 text-[0.73rem] uppercase tracking-wider text-muted max-sm:gap-4.5">

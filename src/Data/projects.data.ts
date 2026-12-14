@@ -55,7 +55,7 @@ export const projects: Project[] = [
         technologies: ['Vue', 'TypeScript', 'Tailwind', 'Vite'],
         repository: `${DEVGIT}/Ansari-Codes.github.io`,
         liveLink: 'https://ansari-codes.github.io',
-        screenshots: [{ src: new URL('../assets/projects/portfolio-screenshot.png', import.meta.url).href, alt: 'Portfolio homepage screenshot' }],
+        screenshots: [{ src: new URL('../assets/projects/portfolio-screenshot.svg', import.meta.url).href, alt: 'Portfolio homepage screenshot' }],
         blog: {
             sections: {
                 about: 'The Ansari Codes Portfolio is the public home for my work as a developer. It brings together a curated project archive, short technical write-ups for each project, and a concise record of the tools and ideas I work with. The site is intended to function as both a showcase and a living reference for anyone evaluating my work, including collaborators, recruiters, and other developers.',
@@ -80,7 +80,7 @@ export const projects: Project[] = [
         technologies: ['Python', 'Manim', 'Transpilers', 'Domain-Specific Languages', 'VibeCoding'],
         repository: `${DEVGIT}/manimscript`,
         icon: new URL('../assets/projects/mnmscript.svg', import.meta.url).href,
-        screenshots: [{ src: new URL('../assets/projects/manimscript-screenshot.png', import.meta.url).href, alt: 'ManimScript project screenshot' }],
+        screenshots: [{ src: new URL('../assets/projects/manimscript-screenshot.svg', import.meta.url).href, alt: 'ManimScript project screenshot' }],
         blog: {
             sections: {
                 about: 'ManimScript is a declarative language for describing animation objects, scenes, and timelines. It translates these descriptions into Python code for Manim, aiming to make animation scripting more readable and structured.',
@@ -100,7 +100,7 @@ export const projects: Project[] = [
         repository: `${DEVGIT}/hskplus`,
         liveLink: 'https://desihop.net/hskplus',
         icon: new URL('../assets/projects/hskplus.svg', import.meta.url).href,
-        screenshots: [{ src: new URL('../assets/projects/hskplus-screenshot.png', import.meta.url).href, alt: 'HSK Plus application screenshot' }],
+        screenshots: [{ src: new URL('../assets/projects/hskplus-screenshot.svg', import.meta.url).href, alt: 'HSK Plus application screenshot' }],
         blog: {
             sections: {
                 about: 'HSK Plus is a Mandarin Chinese learning platform focused on structured study and progression. It brings learning activities and study resources together in an interactive web experience.',
@@ -126,7 +126,7 @@ export const projects: Project[] = [
         technologies: ['TypeScript', 'Vue', 'Tailwind', 'Vite', 'VibeCoding'],
         repository: `${DEVGIT}/fincalc`,
         icon: new URL('../assets/projects/fincalc.svg', import.meta.url).href,
-        screenshots: [{ src: new URL('../assets/projects/fincalc-screenshot.png', import.meta.url).href, alt: 'FinCalc application screenshot' }],
+        screenshots: [{ src: new URL('../assets/projects/fincalc-screenshot.svg', import.meta.url).href, alt: 'FinCalc application screenshot' }],
         blog: {
             sections: {
                 about: 'FinCalc is a collection of financial calculators presented through a web interface. The goal is to make common financial calculations easier to access and use, with each calculator focused on a single task and a clear set of inputs and outputs.',
@@ -172,7 +172,7 @@ export const projects: Project[] = [
         repository: `${DEVGIT}/social-app`,
         liveLink: 'https://ansari-codes.github.io/social-app',
         icon: new URL('../assets/projects/dotmuted.svg', import.meta.url).href,
-        screenshots: [{ src: new URL('../assets/projects/dotmuted-screenshot.png', import.meta.url).href, alt: 'Social App screenshot' }],
+        screenshots: [{ src: new URL('../assets/projects/dotmuted-screenshot.svg', import.meta.url).href, alt: 'Social App screenshot' }],
         blog: {
             sections: {
                 about: 'DotMuted is an experimental social platform that combines ideas from familiar social networks with its own features. It explores posts, conversations, and different ways people might interact in a community, and was built as a full-stack project spanning a Vue frontend and a Python backend.',
@@ -210,8 +210,8 @@ export const projects: Project[] = [
         technologies: ['Vue', 'FastAPI', 'Python', 'AI', 'LLM APIs', 'Local AI'],
         repository: `${DEVGIT}/personal-workbook-lm`,
         icon: new URL('../assets/projects/pawm.svg', import.meta.url).href,
-        banner: new URL('../assets/projects/pawm-banner.jpg', import.meta.url).href,
-        screenshots: [{ src: new URL('../assets/projects/pawm-screenshot.jpg', import.meta.url).href, alt: 'Personal Workbook LM screenshot' }],
+        banner: new URL('../assets/projects/pawm-banner.svg', import.meta.url).href,
+        screenshots: [{ src: new URL('../assets/projects/pawm-screenshot.svg', import.meta.url).href, alt: 'Personal Workbook LM screenshot' }],
         blog: {
             sections: {
                 about: 'Personal Workbook LM is a personal workspace for interacting with language models and organizing AI-assisted work. It explores API-based and local AI workflows, including a bring-your-own-key approach, and is designed to run locally on the user’s machine.',
@@ -249,7 +249,7 @@ export const projects: Project[] = [
         repository: `${DEVGIT}/kutlync`,
         liveLink: 'https://ansari-codes.github.io/kutlync',
         icon: new URL('../assets/projects/kutlync.svg', import.meta.url).href,
-        screenshots: [{ src: new URL('../assets/projects/kutlync-screenshot.png', import.meta.url).href, alt: 'KutLync application screenshot' }],
+        screenshots: [{ src: new URL('../assets/projects/kutlync-screenshot.svg', import.meta.url).href, alt: 'KutLync application screenshot' }],
         blog: {
             sections: {
                 about: 'KutLync is a full-stack URL shortener that converts long links into compact, shareable URLs. It pairs a Vue 3 and TypeScript frontend with a Python FastAPI backend, and was built to exercise the full path from browser input through API handling, validation, persistence, and redirect resolution.',
@@ -275,7 +275,7 @@ export const projects: Project[] = [
         group: 'local',
         technologies: ['Python', 'NiceGUI', 'Qwen', 'Local AI'],
         repository: `${DEVGIT}/offline-assistant`,
-        screenshots: [{ src: new URL('../assets/projects/qod-screenshot.png', import.meta.url).href, alt: 'Qwen on Desktop screenshot' }],
+        screenshots: [{ src: new URL('../assets/projects/qod-screenshot.svg', import.meta.url).href, alt: 'Qwen on Desktop screenshot' }],
         blog: {
             sections: {
                 about: 'QOD is a desktop-style application for working with Qwen language models locally. It uses a Python and NiceGUI interface to explore a local AI experience, keeping the model and the interaction on the user’s own machine.',
@@ -296,7 +296,7 @@ export const projects: Project[] = [
         liveLink: 'https://qtm-deploy.onrender.com',
         icon: new URL('../assets/projects/qtm.svg', import.meta.url).href,
         banner: new URL('../assets/projects/qtm-banner.svg', import.meta.url).href,
-        screenshots: [{ src: new URL('../assets/projects/qtm-screenshot.png', import.meta.url).href, alt: 'Task Manager application screenshot' }],
+        screenshots: [{ src: new URL('../assets/projects/qtm-screenshot.svg', import.meta.url).href, alt: 'Task Manager application screenshot' }],
         blog: {
             sections: {
                 about: 'Quick Task Manager is a full-stack task-organizing application built with Vue and Fastify. It aims to offer more functionality than a minimal to-do list while keeping the experience straightforward, covering authentication, task management, and a dashboard view.',
@@ -341,7 +341,7 @@ export const projects: Project[] = [
         group: 'other',
         technologies: ['HTML', 'CSS', 'JavaScript', 'Web Development', 'VibeCoding'],
         repository: `${DEVGIT}/games`,
-        screenshots: [{ src: new URL('../assets/projects/games-screenshot.png', import.meta.url).href, alt: 'Browser games screenshot' }],
+        screenshots: [{ src: new URL('../assets/projects/games-screenshot.svg', import.meta.url).href, alt: 'Browser games screenshot' }],
         blog: {
             sections: {
                 about: 'Games is a collection of browser-based game experiments made with HTML and web technologies. The repository brings together small games and interactive ideas, each built as a self-contained web experience.',
@@ -418,8 +418,8 @@ export const projects: Project[] = [
         group: 'python',
         technologies: ['Python', 'Terminal', 'Jupyter Notebook'],
         repository: `${DEVGIT}/progressive_py`,
-        icon: new URL('../assets/projects/progressive_py.png', import.meta.url).href,
-        banner: new URL('../assets/projects/progressive_py-banner.png', import.meta.url).href,
+        icon: new URL('../assets/projects/progressive_py.svg', import.meta.url).href,
+        banner: new URL('../assets/projects/progressive_py-banner.svg', import.meta.url).href,
         screenshots: [{ src: new URL('../assets/projects/progressive_py-screenshot.png', import.meta.url).href, alt: 'Progressive Py Styled Progressbar' }],
         blog: {
             sections: {
