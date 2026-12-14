@@ -18,6 +18,8 @@ export interface Certificate {
     date: string
     credentialId?: string
     verifyUrl: string
+    image: string
+    imageAlt: string
     description: string
     skills: string[]
     sections: CertificateSections
@@ -33,6 +35,8 @@ export const certificates: Certificate[] = [
         date: 'December 2026',
         credentialId: 'C3TST6XEP6CT',
         verifyUrl: 'https://www.coursera.org/account/accomplishments/verify/C3TST6XEP6CT',
+        image: new URL('../assets/certificates/fastapi-certificate.svg', import.meta.url).href,
+        imageAlt: 'Packt Coursera certificate for Introduction to FastAPI and Backend Development Fundamentals, awarded to Muhammad Abu Bakar Siddique on 14 December 2026',
         description: 'Building scalable REST APIs with FastAPI — async programming, SQLModel database integration, and robust, validated API design.',
         skills: [
             'FastAPI',
@@ -65,6 +69,8 @@ export const certificates: Certificate[] = [
         issuer: 'Harvard University',
         date: '2026',
         verifyUrl: 'https://cs50.harvard.edu/certificates/a8d99f6f-8336-4512-abf2-3a4d941378c0',
+        image: new URL('../assets/certificates/cs50x-certificate.svg', import.meta.url).href,
+        imageAlt: 'Harvard CS50x certificate awarded to Muhammad Abu Bakar Siddique in 2026 for completing ten problem sets and one final project',
         description: "Harvard's introduction to computer science — programming foundations in Scratch, C, and Python, data structures, algorithms, and a first taste of Flask web development.",
         skills: [
             'Computer Science Fundamentals',

@@ -8,8 +8,14 @@ import CompLandCard from './Common/CompLandCard.vue'
 <template>
   <CompLandSection id="certificates" first="Proof of" second="learning.">
     <div class="mt-10 grid grid-cols-1 gap-3 md:grid-cols-2 max-w-6xl mx-auto">
-      <CompLandCard v-for="certificate in certificates" :key="certificate.id" class="h-full flex-col p-6">
-        <div class="flex w-full flex-1 flex-col">
+      <CompLandCard v-for="certificate in certificates" :key="certificate.id"
+        class="h-full flex-col overflow-hidden">
+        <figure class="w-full p-4 pb-0">
+          <img :src="certificate.image" :alt="certificate.imageAlt" width="1400" height="1082"
+            loading="lazy" decoding="async"
+            class="aspect-[1400/1082] w-full rounded-xl border border-line bg-white object-cover shadow-(--shadow-panel)" />
+        </figure>
+        <div class="flex w-full flex-1 flex-col p-6 pt-4">
           <p class="text-sm font-bold uppercase tracking-[0.14em] text-brand">
             {{ certificate.issuer }}<template v-if="certificate.platform"> · {{ certificate.platform }}</template>
             <span class="font-semibold normal-case tracking-normal text-muted">— {{ certificate.date }}</span>
